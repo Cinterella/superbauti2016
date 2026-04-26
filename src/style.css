@@ -1,0 +1,200 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #18202d;
+  background: #eff3f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  min-height: 100vh;
+  padding: 24px 14px;
+}
+
+.layout {
+  max-width: 940px;
+  margin: 0 auto;
+  display: grid;
+  gap: 16px;
+}
+
+.card,
+.status {
+  background: #ffffff;
+  border: 1px solid #d4dde7;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.card {
+  padding: 18px;
+  text-align: center;
+}
+
+.game-card {
+  display: grid;
+  gap: 12px;
+}
+
+.status {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+}
+
+h1,
+h2 {
+  margin: 0 0 8px;
+  color: #0d1b2a;
+}
+
+p {
+  margin: 0;
+}
+
+.form {
+  margin-top: 14px;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+
+.mode-grid {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(200px, 1fr));
+}
+
+.mode-btn {
+  width: 100%;
+}
+
+label {
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  max-width: 320px;
+  border: 1px solid #b5c4d5;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ffffff;
+  background: #2079f1;
+}
+
+button:hover {
+  background: #1869d2;
+}
+
+.argentina-map {
+  width: min(390px, 100%);
+  margin: 0 auto;
+  border: 1px solid #d0dae8;
+  border-radius: 12px;
+  background: #f8fbff;
+  padding: 10px;
+}
+
+.argentina-map .province path,
+.argentina-map .province polygon,
+.argentina-map path.province,
+.argentina-map polygon.province {
+  fill: #c7d4e3;
+  stroke: #5c6f83;
+  stroke-width: 1.5;
+  transition: fill 0.2s ease;
+}
+
+.argentina-map .province.active path,
+.argentina-map .province.active polygon,
+.argentina-map path.province.active,
+.argentina-map polygon.province.active {
+  fill: #ff8a3d;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.option-btn {
+  width: 100%;
+}
+
+.option-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.feedback-banner {
+  min-height: 40px;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-weight: 700;
+}
+
+.feedback-banner.correct {
+  background: #d8f5df;
+  color: #13692d;
+}
+
+.feedback-banner.incorrect {
+  background: #fde2e2;
+  color: #9f1f1f;
+}
+
+.feedback-placeholder {
+  min-height: 40px;
+}
+
+.learning-banner {
+  min-height: 40px;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #eef3ff;
+  color: #243b67;
+  font-weight: 700;
+}
+
+.learning-placeholder {
+  min-height: 40px;
+}
+
+.result-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+  .mode-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .options {
+    grid-template-columns: 1fr;
+  }
+}
